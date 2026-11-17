@@ -28,9 +28,34 @@ F_LOG = 'practice/15_사출성형_로그.csv'
 # print(cnt_zero, cnt_vel, cnt_nine)
 
 
-print("-----실습2-----")
-df=pd.read_csv(F_PROC)
-print(df.shape, df.head(3))
-df.info()
-max_vel=df['최대사출속도'].describe()
-print(max_vel[['count','min','max']])
+# print("-----실습2-----")
+# df=pd.read_csv(F_PROC)
+# print(df.shape, df.head(3).to_string(index=False))
+# df.info()
+# max_vel=df['최대사출속도'].describe()
+# print(max_vel[['count','min','max']])
+
+
+print("-----실습3-----")
+
+
+print("-----실습4-----")
+
+
+
+# print('------실습5-----')
+# df=pd.read_csv(F_PROC)
+# missing_rate = df.isna().mean()*100
+# top3_miss = missing_rate.sort_values(ascending=False).head(3).round(1)
+# for x in top3_miss:
+#         print(x,"%")
+
+# row_nan = df.isna().sum(axis=1) #한 행의 결측치 개수는?
+
+# nan_row = (row_nan== 0).sum()  #결측치 ㅇ
+# nonan_row = (row_nan > 0).sum() #결측치 ㄴㄴ
+# more_than_five = (row_nan >= 5).sum()
+
+# print(f'결측치 있는 행{nonan_row}/결측치 없는 행{nan_row}/결측치 5개 이상인 행{more_than_five}')
+
+# 
