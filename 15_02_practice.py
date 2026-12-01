@@ -21,3 +21,4 @@ matrix = pd.DataFrame(['대체 평균':n_mean ,'대체 중앙값':n_median])
 print(matrix)
 
 
+  
